@@ -14,38 +14,38 @@ int main()
 {
 	cout << " Structure exp " << endl;
 
-	struct employee harry;
+	struct employee hunain;
 
-	struct employee samad;
+	struct employee asad;
 
-	struct employee suman;
+	struct employee sara;
 
-	harry.eID = 100;
-	harry.favChar = 'm';
-	harry.Salary = 10000;
+	hunain.eID = 100;
+	hunain.favChar = 'm';
+	hunain.Salary = 10000;
 
-	samad.eID = 200;
-	samad.favChar = 'h';
-	samad.Salary = 9000;
+ asad.eID = 200;
+	asad.favChar = 'h';
+	asad.Salary = 9000;
 
-	suman.eID = 300;
-	suman.favChar = 'z';
-	suman.Salary = 8000;
+	sara.eID = 300;
+	sara.favChar = 'z';
+	sara.Salary = 8000;
 
-	cout << " Emplyee Harry's eID = " << harry.eID << endl;
+	cout << " Emplyee Hunain's eID = " << hunain.eID << endl;
 
-	cout << " Emplyee samad's eID = " << samad.eID << endl;
+	cout << " Emplyee Asad's eID = " << asad.eID << endl;
 
-	cout << " Emplyee suman's eID = " << suman.eID << endl;
+	cout << " Emplyee Sara's eID = " << sara.eID << endl;
 
-	cout << " Emplyee Harry's favChar  = " << harry.favChar << endl;
+	cout << " Emplyee Hunain's favChar  = " << hunain.favChar << endl;
 
-	cout << " Emplyee samad's favChar  = " << samad.favChar << endl;
+	cout << " Emplyee asad's favChar  = " << asad.favChar << endl;
 
-	cout << " Emplyee suman's favChar  = " << suman.favChar << endl;
+	cout << " Emplyee sara's favChar  = " << sara.favChar << endl;
 
-	cout << " Emplyee Harry's Salary  = " << harry.Salary << endl;
+	cout << " Emplyee Hunain's Salary  = " << hunain.Salary << endl;
 
-	cout << " Emplyee samad's Salary  = " << samad.Salary << endl;
+	cout << " Emplyee asad's Salary  = " << asad.Salary << endl;
 
-	cout << " Emplyee suman's Salary = " << suman.Salary << endl;
+	cout << " Emplyee sara's Salary = " << sara.Salary << endl;
