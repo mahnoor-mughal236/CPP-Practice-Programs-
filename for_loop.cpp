@@ -108,7 +108,7 @@ int main()
 	}
 
 	cout << endl
-		 << " Second Exp of for loop       " << endl;
+		 << " Nested loop   " << endl;
 
 	cout << " =======================" << endl;
 
