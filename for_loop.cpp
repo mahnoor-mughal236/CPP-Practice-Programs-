@@ -102,4 +102,24 @@ int main()
 	// in complete till now
 
 	cout << endl;
+		for (int m = 1; m <= 100; m++)
+	{
+		cout << m << endl;
+	}
+
+	cout << endl
+		 << " Second Exp of for loop       " << endl;
+
+	cout << " =======================" << endl;
+
+	for (int k = 1; k <= 4; k++)
+
+	{
+		for (int m = 1; m <= 4; m++)
+		{
+			cout << "#"
+				 << "    " ; // Aisi blank print krny s har # k beech m space a Jaye ga
+		}
+		cout << endl;
+	
 }
