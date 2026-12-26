@@ -67,4 +67,19 @@ int main()
 
 	cout << " ! b > 20 =  " << (!b > 20) << endl; // use of     NOT operator
 
+	 // Use of "Cast Operator "
+ 
+     cout << "  Cast Operator " << endl  ;
+     
+     cout << "====================" << endl;
+     	
+ 	float a = 20.19 ;
+ 	
+ 	cout << " a = " << int ( a) << endl ;
+ 	
+ 	char h = ' A ' ;
+ 	
+ 	cout << " A = " << int ( h ) << endl;
+ 	
+
 	return 0;
